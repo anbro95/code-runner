@@ -1,0 +1,36 @@
+
+
+textarea {
+    resize: none;
+    height: 60%;
+    width: 45%;
+    position: absolute;
+    bottom: 1%;
+}
+
+#outputArea {
+    right: 1%;
+    background-color: black;
+    color: white;
+}
+
+#inputArea {
+    left: 1%
+}
+
+#languageSelect {
+    position: absolute;
+    right: 45%;
+    left: 45%;
+    top: 30%;
+}
+
+#runButton {
+    position: absolute;
+    right: 45%;
+    left: 45%;
+    top: 35%;
+    background-color: hotpink;
+    color: blue;
+    cursor: pointer;
+}
